@@ -1,19 +1,22 @@
 class Solution {
-    HashSet<Integer> set = new HashSet<>();
     public int countDistinctIntegers(int[] nums) {
         int n = nums.length;
+        HashSet<Integer> set = new HashSet<>();
+
         for(int i=0;i<n;i++){
             set.add(nums[i]);
-        }
-        for (int i = 0; i < n; i++) {
-            int temp = nums[i];
-            int rev = 0;
-            while (temp > 0) {
-                rev = rev * 10 + (temp % 10);
-                temp /= 10;
-            }
-            set.add(rev);
+            set.add(reverse(nums[i]));
         }
         return set.size();
+    }
+
+    private int reverse(int n){
+        int rev = 0;
+        while(n > 0){
+            int last = n % 10;
+            rev = rev * 10 + last;
+            n = n/10;
+        }
+        return rev;
     }
 }

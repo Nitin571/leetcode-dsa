@@ -1,17 +1,17 @@
 
 class Solution {
     public int nthUglyNumber(int n, int a, int b, int c) {
-
         long left = 1;
         long right = 2000000000L;
 
         long ab = lcm(a, b);
         long bc = lcm(b, c);
         long ac = lcm(a, c);
-
         long abc = lcm(ab, c);
 
-        while (left < right) {
+        long result = 0;
+
+        while (left <= right) {
 
             long mid = left + (right - left) / 2;
 
@@ -20,17 +20,17 @@ class Solution {
                        + mid / abc;
 
             if (count >= n) {
-                right = mid;
-            } 
+                result = mid;
+                right = mid - 1;
+            }
             else {
                 left = mid + 1;
             }
         }
 
-        return (int) left;
+        return (int) result;
     }
 
-    // Calculate GCD
     public long gcd(long a, long b) {
         while (b != 0) {
             long temp = b;
@@ -40,7 +40,6 @@ class Solution {
         return a;
     }
 
-    // Calculate LCM
     public long lcm(long a, long b) {
         return (a / gcd(a, b)) * b;
     }

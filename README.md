@@ -18,6 +18,7 @@
 | [0572-subtree-of-another-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0652-find-duplicate-subtrees](https://github.com/Nitin571/leetcode-dsa/tree/main/0652-find-duplicate-subtrees/) | Medium |
 | [0654-maximum-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/0654-maximum-binary-tree/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Nitin571/leetcode-dsa/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0894-all-possible-full-binary-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/0894-all-possible-full-binary-trees/) | Medium |
@@ -40,6 +41,7 @@
 | [0572-subtree-of-another-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0652-find-duplicate-subtrees](https://github.com/Nitin571/leetcode-dsa/tree/main/0652-find-duplicate-subtrees/) | Medium |
 | [0951-flip-equivalent-binary-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Nitin571/leetcode-dsa/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
@@ -159,6 +161,7 @@
 | [0572-subtree-of-another-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0652-find-duplicate-subtrees](https://github.com/Nitin571/leetcode-dsa/tree/main/0652-find-duplicate-subtrees/) | Medium |
 | [0654-maximum-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/0654-maximum-binary-tree/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Nitin571/leetcode-dsa/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0894-all-possible-full-binary-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/0894-all-possible-full-binary-trees/) | Medium |
@@ -554,6 +557,7 @@
 | [0525-contiguous-array](https://github.com/Nitin571/leetcode-dsa/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Nitin571/leetcode-dsa/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0621-task-scheduler](https://github.com/Nitin571/leetcode-dsa/tree/main/0621-task-scheduler/) | Medium |
+| [0652-find-duplicate-subtrees](https://github.com/Nitin571/leetcode-dsa/tree/main/0652-find-duplicate-subtrees/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/Nitin571/leetcode-dsa/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0706-design-hashmap](https://github.com/Nitin571/leetcode-dsa/tree/main/0706-design-hashmap/) | Easy |
 | [0720-longest-word-in-dictionary](https://github.com/Nitin571/leetcode-dsa/tree/main/0720-longest-word-in-dictionary/) | Medium |

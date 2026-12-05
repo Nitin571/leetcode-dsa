@@ -637,6 +637,7 @@
 | [2104-sum-of-subarray-ranges](https://github.com/Nitin571/leetcode-dsa/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Nitin571/leetcode-dsa/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2487-remove-nodes-from-linked-list](https://github.com/Nitin571/leetcode-dsa/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Nitin571/leetcode-dsa/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -709,6 +710,7 @@
 | [3360-stone-removal-game](https://github.com/Nitin571/leetcode-dsa/tree/main/3360-stone-removal-game/) | Easy |
 | [3477-fruits-into-baskets-ii](https://github.com/Nitin571/leetcode-dsa/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Nitin571/leetcode-dsa/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Nitin571/leetcode-dsa/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3612-process-string-with-special-operations-i](https://github.com/Nitin571/leetcode-dsa/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3614-process-string-with-special-operations-ii](https://github.com/Nitin571/leetcode-dsa/tree/main/3614-process-string-with-special-operations-ii/) | Hard |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/Nitin571/leetcode-dsa/tree/main/3688-bitwise-or-of-even-numbers-in-an-array/) | Easy |
@@ -840,6 +842,7 @@
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Nitin571/leetcode-dsa/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Nitin571/leetcode-dsa/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Nitin571/leetcode-dsa/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Nitin571/leetcode-dsa/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3612-process-string-with-special-operations-i](https://github.com/Nitin571/leetcode-dsa/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3614-process-string-with-special-operations-ii](https://github.com/Nitin571/leetcode-dsa/tree/main/3614-process-string-with-special-operations-ii/) | Hard |
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/Nitin571/leetcode-dsa/tree/main/3849-maximum-bitwise-xor-after-rearrangement/) | Medium |

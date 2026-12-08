@@ -14,16 +14,13 @@ class Solution {
         int ans = 0;
 
         for (int i = 0; i < n; i++) {
-
-            // Left-side sum
             prefixSum += nums[i];
 
             long first = prefixSum / (i + 1);
 
             long last = 0;
 
-            // Right side exists
-            if (i != n - 1) {
+            if (i < n - 1) {
                 long rightSum = totalSum - prefixSum;
                 last = rightSum / (n - i - 1);
             }

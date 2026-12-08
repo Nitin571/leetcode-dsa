@@ -14,25 +14,29 @@
  * }
  */
 class Solution {
+    int maxLevel = -1;
+    int ans = 0;
+
     public int findBottomLeftValue(TreeNode root) {
-        int ans = root.val;
-        Queue<TreeNode> q = new LinkedList<>();
-        q.add(root);
-        while(!q.isEmpty()){
-            int size = q.size();
-            for(int i=0;i<size;i++){
-                TreeNode curr = q.remove();
-                if(i == 0){
-                    ans = curr.val;
-                }
-                if(curr.left != null){
-                    q.add(curr.left);
-                }
-                if(curr.right != null){
-                    q.add(curr.right);
-                }
-            }
-        }
+        dfs(root, 0);
         return ans;
+    }
+
+    private void dfs(TreeNode root, int level) {
+        if (root == null) {
+            return;
+        }
+
+        // First node found at this level
+        if (level > maxLevel) {
+            maxLevel = level;
+            ans = root.val;
+        }
+
+        // Visit left first
+        dfs(root.left, level + 1);
+
+        // Then visit right
+        dfs(root.right, level + 1);
     }
 }

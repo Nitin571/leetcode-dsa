@@ -20,7 +20,7 @@ class Solution {
 
             long last = 0;
 
-            if (i < n - 1) {
+            if (i != n - 1) {
                 long rightSum = totalSum - prefixSum;
                 last = rightSum / (n - i - 1);
             }

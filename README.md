@@ -27,6 +27,7 @@
 | [0894-all-possible-full-binary-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/0894-all-possible-full-binary-trees/) | Medium |
 | [0951-flip-equivalent-binary-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Nitin571/leetcode-dsa/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Depth-First Search
@@ -51,6 +52,7 @@
 | [0652-find-duplicate-subtrees](https://github.com/Nitin571/leetcode-dsa/tree/main/0652-find-duplicate-subtrees/) | Medium |
 | [0951-flip-equivalent-binary-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Nitin571/leetcode-dsa/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Nitin571/leetcode-dsa/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
@@ -179,6 +181,7 @@
 | [0894-all-possible-full-binary-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/0894-all-possible-full-binary-trees/) | Medium |
 | [0951-flip-equivalent-binary-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Nitin571/leetcode-dsa/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Breadth-First Search
@@ -197,6 +200,7 @@
 | [0617-merge-two-binary-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Nitin571/leetcode-dsa/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Array
 | Problem Name | Difficulty |

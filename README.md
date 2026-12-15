@@ -55,6 +55,7 @@
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Nitin571/leetcode-dsa/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Nitin571/leetcode-dsa/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Nitin571/leetcode-dsa/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Nitin571/leetcode-dsa/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -203,6 +204,7 @@
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Nitin571/leetcode-dsa/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Nitin571/leetcode-dsa/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Nitin571/leetcode-dsa/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -348,6 +350,7 @@
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Nitin571/leetcode-dsa/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Nitin571/leetcode-dsa/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/Nitin571/leetcode-dsa/tree/main/1991-find-the-middle-index-in-array/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/Nitin571/leetcode-dsa/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Nitin571/leetcode-dsa/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Nitin571/leetcode-dsa/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/Nitin571/leetcode-dsa/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
@@ -902,6 +905,7 @@
 | [1260-shift-2d-grid](https://github.com/Nitin571/leetcode-dsa/tree/main/1260-shift-2d-grid/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/Nitin571/leetcode-dsa/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Nitin571/leetcode-dsa/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/Nitin571/leetcode-dsa/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |

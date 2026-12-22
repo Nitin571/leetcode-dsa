@@ -1,24 +1,32 @@
 class Solution {
     public int minDeletion(String s, int k) {
-        int ans = 0;
-
-        TreeMap<Character, Integer> map = new TreeMap<>();
+        int[] freq = new int[26];
 
         for (int i = 0; i < s.length(); i++) {
-            char ch = s.charAt(i);
-            map.put(ch, map.getOrDefault(ch, 0) + 1);
+            freq[s.charAt(i) - 'a']++;
         }
 
-        int d = map.size() - k;
+        int distinct = 0;
 
-        if (d <= 0) {
+        for (int i = 0; i < 26; i++) {
+            if (freq[i] > 0) {
+                distinct++;
+            }
+        }
+
+        if (distinct <= k) {
             return 0;
-        } else {
-            List<Integer> list = new ArrayList<>(map.values());
-            Collections.sort(list);
+        }
 
-            for (int i = 0; i < d; i++) {
-                ans += list.get(i);
+        Arrays.sort(freq);
+
+        int ans = 0;
+        int d = distinct - k;
+
+        for (int i = 0; i < 26 && d > 0; i++) {
+            if (freq[i] > 0) {
+                ans += freq[i];
+                d--;
             }
         }
 

@@ -473,6 +473,7 @@
 | [3870-count-commas-in-range](https://github.com/Nitin571/leetcode-dsa/tree/main/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/Nitin571/leetcode-dsa/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Nitin571/leetcode-dsa/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3894-traffic-signal-color](https://github.com/Nitin571/leetcode-dsa/tree/main/3894-traffic-signal-color/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -754,6 +755,7 @@
 | [3614-process-string-with-special-operations-ii](https://github.com/Nitin571/leetcode-dsa/tree/main/3614-process-string-with-special-operations-ii/) | Hard |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/Nitin571/leetcode-dsa/tree/main/3688-bitwise-or-of-even-numbers-in-an-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Nitin571/leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Nitin571/leetcode-dsa/tree/main/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -897,6 +899,7 @@
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/Nitin571/leetcode-dsa/tree/main/3849-maximum-bitwise-xor-after-rearrangement/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Nitin571/leetcode-dsa/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Nitin571/leetcode-dsa/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Nitin571/leetcode-dsa/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/Nitin571/leetcode-dsa/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |

@@ -1,42 +1,40 @@
 class Solution {
     public int minLights(int[] lights) {
         int n = lights.length;
-        int[] diff = new int[n + 1];    // If diff size is n, check whether right + 1 < n before doing diff[right + 1]--.
 
+        int[] diff = new int[n];
+
+        // Apply range updates using the lights array
         for (int i = 0; i < n; i++) {
             if (lights[i] > 0) {
-                int left = Math.max(0, i - lights[i]);
-                int right = Math.min(n - 1, i + lights[i]);
+                int L = Math.max(0, i - lights[i]);
+                int R = Math.min(n - 1, i + lights[i]);
 
-                diff[left]++;
-                diff[right + 1]--;
+                diff[L] += 1;
+                if(R+1 < n)
+                    diff[R + 1] -= 1;
             }
         }
 
-        int cover = 0;
+        int cumSum = 0;
+        int result = 0;
 
         for (int i = 0; i < n; i++) {
-            cover += diff[i];
-            diff[i] = cover;
-        }
+            cumSum += diff[i];
 
-        int ans = 0;
-        int extraRight = -1;
+            if (cumSum == 0) {
+                result++;
 
-        for (int i = 0; i < n; i++) {
+                cumSum += 1;
 
-            // Already illuminated
-            if (diff[i] > 0 || i <= extraRight) {
-                continue;
+                int R = Math.min(n - 1, i + 2);
+
+                if (R + 1 < n) {
+                    diff[R + 1] -= 1;
+                }
             }
-
-            // Install additional bulb at i + 1
-            ans++;
-
-            int pos = Math.min(n - 1, i + 1);
-            extraRight = Math.min(n - 1, pos + 1);
         }
 
-        return ans; 
+        return result;
     }
 }

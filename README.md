@@ -354,6 +354,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Nitin571/leetcode-dsa/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/Nitin571/leetcode-dsa/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/Nitin571/leetcode-dsa/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Nitin571/leetcode-dsa/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Nitin571/leetcode-dsa/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Nitin571/leetcode-dsa/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/Nitin571/leetcode-dsa/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
@@ -614,6 +615,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Nitin571/leetcode-dsa/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Nitin571/leetcode-dsa/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Nitin571/leetcode-dsa/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Nitin571/leetcode-dsa/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/Nitin571/leetcode-dsa/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Nitin571/leetcode-dsa/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Nitin571/leetcode-dsa/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -882,6 +884,7 @@
 | [1927-sum-game](https://github.com/Nitin571/leetcode-dsa/tree/main/1927-sum-game/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Nitin571/leetcode-dsa/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Nitin571/leetcode-dsa/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Nitin571/leetcode-dsa/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Nitin571/leetcode-dsa/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Nitin571/leetcode-dsa/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nitin571/leetcode-dsa/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -1019,6 +1022,7 @@
 | [1267-count-servers-that-communicate](https://github.com/Nitin571/leetcode-dsa/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/Nitin571/leetcode-dsa/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Nitin571/leetcode-dsa/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Nitin571/leetcode-dsa/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Nitin571/leetcode-dsa/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nitin571/leetcode-dsa/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Nitin571/leetcode-dsa/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |

@@ -1,15 +1,10 @@
 class Solution {
     public int findCenter(int[][] edges) {
-        int[] a = edges[0];
-        int[] b = edges[1];
-
-        for (int i = 0; i < 2; i++) {
-            for (int j = 0; j < 2; j++) {
-                if (a[i] == b[j]) {
-                    return a[i];
-                }
-            }
+        if(edges[0][0] == edges[1][0] || edges[0][0] == edges[1][1]){
+            return edges[0][0];
         }
-        return 0;
+        else{
+            return edges[0][1];
+        }
     }
 }

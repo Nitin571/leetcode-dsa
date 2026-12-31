@@ -1176,6 +1176,7 @@
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Nitin571/leetcode-dsa/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Nitin571/leetcode-dsa/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
